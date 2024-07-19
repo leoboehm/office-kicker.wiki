@@ -11,3 +11,4 @@ https://58457-3000.4.codesphere.com/
 
 ## Blog Post
 https://github.com/leoboehm/office-kicker/blob/main/BlogPost.md
+https://docs.google.com/document/d/1LSl0nTDVGbiJO_o_1Vhpt0CRQX53nsYW07D5_vwIWH0/edit?usp=sharing
